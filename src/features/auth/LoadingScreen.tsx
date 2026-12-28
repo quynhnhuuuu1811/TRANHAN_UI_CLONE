@@ -66,7 +66,7 @@ export function LoadingScreen({ t, progress, fading }: Props) {
             />
           ))}
           <img
-            src="/ATIN-Logo.png"
+            src={`${import.meta.env.BASE_URL}ATIN-Logo.png`}
             alt="ATIN Logo"
             className="atin-logo-crop relative z-10 w-[74%] max-w-[400px] select-none drop-shadow-[0_6px_18px_rgba(0,68,164,0.10)]"
           />

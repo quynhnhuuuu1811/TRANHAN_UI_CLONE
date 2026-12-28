@@ -30,12 +30,12 @@ export function Sidebar({ page, pending, collapsed, onNavigate, onToggleCollapse
             aria-label="Mở rộng thanh điều hướng"
             className="mx-auto inline-flex h-9 w-11 cursor-pointer items-center justify-center rounded-lg border border-line bg-surface-card transition-colors hover:bg-surface-subtle"
           >
-            <img alt="ATIN" src="/ATIN-Logo.png" className="atin-logo-crop h-auto w-9 select-none" />
+            <img alt="ATIN" src={`${import.meta.env.BASE_URL}ATIN-Logo.png`} className="atin-logo-crop h-auto w-9 select-none" />
           </button>
         ) : (
           <>
             <div className="flex min-w-0 items-center gap-2">
-              <img alt="ATIN" src="/ATIN-Logo.png" className="atin-logo-crop h-6 w-auto shrink-0 select-none" />
+              <img alt="ATIN" src={`${import.meta.env.BASE_URL}ATIN-Logo.png`} className="atin-logo-crop h-6 w-auto shrink-0 select-none" />
               <span className="truncate text-[13.5px] font-semibold tracking-tight text-content-heading">
                 ATIN Smart Factory
               </span>

@@ -27,7 +27,7 @@ export function IntroPanel({ t }: { t: Translation }) {
         <div className="inline-flex items-center gap-4">
           <div className="brand-logo-surface inline-flex items-center transition-colors duration-200">
             <img
-              src="/ATIN-Logo.png"
+              src={`${import.meta.env.BASE_URL}ATIN-Logo.png`}
               alt="ATIN — Beyond your vision"
               className="atin-logo-crop w-[136px] select-none sm:w-[152px] 2xl:w-[178px]"
             />
